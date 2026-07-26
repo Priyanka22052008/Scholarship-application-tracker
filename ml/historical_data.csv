@@ -1,0 +1,11 @@
+application_id,days_at_stage,previous_delays,documents_complete,scholarship_type,needs_attention
+S001,5,0,1,Merit,0
+S002,12,2,1,SC,1
+S003,2,0,1,Merit,0
+S004,15,3,0,BC,1
+S005,4,1,1,Merit,0
+S006,10,2,1,SC,1
+S007,3,0,1,BC,0
+S008,14,3,0,Merit,1
+S009,6,1,1,SC,0
+S010,18,4,0,BC,1

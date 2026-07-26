@@ -1,0 +1,105 @@
+[
+  {
+    "application_id": "APP001",
+    "student_name": "Priya",
+    "scholarship": "Merit Scholarship",
+    "applied_date": "2026-07-01",
+    "current_stage": "Verification",
+    "days_at_stage": 5,
+    "status": "Pending",
+    "stage_history": [
+      {
+        "stage": "Submitted",
+        "date": "2026-07-01"
+      },
+      {
+        "stage": "Verification",
+        "date": "2026-07-03"
+      }
+    ]
+  },
+  {
+    "application_id": "APP002",
+    "student_name": "Rahul",
+    "scholarship": "SC Scholarship",
+    "applied_date": "2026-06-25",
+    "current_stage": "Approval",
+    "days_at_stage": 12,
+    "status": "Pending",
+    "stage_history": [
+      {
+        "stage": "Submitted",
+        "date": "2026-06-25"
+      },
+      {
+        "stage": "Verification",
+        "date": "2026-06-28"
+      },
+      {
+        "stage": "Approval",
+        "date": "2026-07-05"
+      }
+    ]
+  },
+  {
+    "application_id": "APP003",
+    "student_name": "Anu",
+    "scholarship": "Merit Scholarship",
+    "applied_date": "2026-07-05",
+    "current_stage": "Disbursement",
+    "days_at_stage": 2,
+    "status": "Approved",
+    "stage_history": [
+      {
+        "stage": "Submitted",
+        "date": "2026-07-05"
+      },
+      {
+        "stage": "Verification",
+        "date": "2026-07-07"
+      },
+      {
+        "stage": "Approval",
+        "date": "2026-07-10"
+      },
+      {
+        "stage": "Disbursement",
+        "date": "2026-07-23"
+      }
+    ]
+  },
+  {
+    "application_id": "APP004",
+    "student_name": "Karthik",
+    "scholarship": "First Graduate Scholarship",
+    "applied_date": "2026-06-20",
+    "current_stage": "Verification",
+    "days_at_stage": 15,
+    "status": "Pending",
+    "stage_history": [
+      {
+        "stage": "Submitted",
+        "date": "2026-06-20"
+      },
+      {
+        "stage": "Verification",
+        "date": "2026-06-25"
+      }
+    ]
+  },
+  {
+    "application_id": "APP005",
+    "student_name": "Divya",
+    "scholarship": "Merit Scholarship",
+    "applied_date": "2026-07-08",
+    "current_stage": "Submitted",
+    "days_at_stage": 3,
+    "status": "Pending",
+    "stage_history": [
+      {
+        "stage": "Submitted",
+        "date": "2026-07-08"
+      }
+    ]
+  }
+]
